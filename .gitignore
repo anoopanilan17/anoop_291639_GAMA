@@ -1,0 +1,16 @@
+# Data (keep locally, don't commit large datasets)
+data/
+
+# Outputs (optional - keep results local)
+outputs/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
